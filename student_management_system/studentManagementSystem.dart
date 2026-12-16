@@ -66,8 +66,7 @@ List<String> getToppers(Map<String, int> students){
   var topper = students.entries.where((e) => e.value>=90).map((e) => e.key).toList();
   return topper;
 }
-// - If there are no students, return null, because you can't average nothing. 🤷‍♀️
-// - Otherwise, add up all the marks (loop over .values) and divide by .length.
+
 double? getAverage(Map<String, int> students){
   var sum = 0;
   if(students.isEmpty){
